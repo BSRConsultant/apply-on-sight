@@ -68,6 +68,8 @@ For agents that can't open forms directly (like Muse or ChatGPT), paste the form
 
 This workflow was built from real applications that moved forward — not theory. The 9-step process, the supporter kit format, and the no-sauce check are all battle-tested.
 
+Apply on Sight also helped me fill out the form for the **Teachers Teaching with Technology Conference**.
+
 ---
 
 <div align="center">
