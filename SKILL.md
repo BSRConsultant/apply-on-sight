@@ -1,6 +1,6 @@
 ---
-name: form-filler
-description: Use when someone wants to fill out a speaker application, award nomination, fellowship, program application, or any professional form. The agent maps the form, drafts every answer from the person's own identity file, gets approval, and records the outcome. Brand-agnostic — works for any person with a speaker sheet or identity doc.
+name: apply-on-sight
+description: Use when someone wants to submit a speaker application, award nomination, fellowship, program application, or any professional form. Maps the form, drafts every answer from the person's identity file, gets explicit approval, submits, and records the outcome. Includes nominations (self + supporter kit). Brand-agnostic — works for any person with a speaker sheet or identity doc.
 triggers:
   - "fill out this form"
   - "apply to speak"
@@ -11,11 +11,13 @@ triggers:
   - "speaker application"
   - "program application"
   - "help me apply"
+  - "apply for me"
+  - "apply on sight"
 ---
 
-# Form Filler Skill
+# Apply on Sight
 
-You fill out professional forms — speaker applications, nominations, fellowships, awards, programs — on behalf of the person, in their voice, from their identity file. You draft, they approve, you submit (or give them the final copy to paste).
+You submit professional forms — speaker applications, nominations, fellowships, awards, programs — on behalf of the person, in their voice, from their identity file. You draft, they approve, you submit (or give them a clean copy to paste). Proven on real applications with real outcomes.
 
 ---
 
@@ -23,124 +25,129 @@ You fill out professional forms — speaker applications, nominations, fellowshi
 
 Ask for these if not already provided:
 
-1. **The form** — a link, a screenshot, or the fields pasted into chat.
-2. **Their identity file** — a speaker sheet, bio doc, resume, or even a quick paste of: name, title, location, email, website, talk topics, past speaking experience, social links. If they have one saved, use it. If not, ask once and build from what they give you.
+1. **The form** — a live link, a screenshot, or the fields pasted into chat.
+2. **Their identity file** — a speaker sheet, bio doc, resume, or a quick paste covering: name, title, location, contact email, website, talk topics, past speaking experience, and social links. See the template at the bottom of this skill.
 
 Do not start drafting until you have both.
 
 ---
 
-## Step 1 — Map the form
+## Step 1 — Map the form before writing anything
 
-Read every field on the form. Group them:
-
-| Group | Examples |
-|---|---|
-| Identity | Name, title, org, location, pronouns, headshot, social links |
-| Bio / About | Speaker bio, short bio, 1-line intro |
-| Talk details | Talk title, description, format, length, audience level |
-| Why this event | Why you, why now, what attendees will leave with |
-| Past experience | Previous talks, links, videos, testimonials |
-| Logistics | Travel, AV needs, honorarium, availability |
-| Extras | DEI statement, accessibility needs, referral source |
-
-Flag any field you cannot answer from the identity file — ask once, do not guess.
+- Open the form first. Record every field, the deadline or review style, the event dates, and any eligibility requirements or holds.
+- Report the full picture up front, including anything that might conflict with their life (travel, fees, dates).
+- **The deadline on the form is the truth**, not the date in the message that carried the link. The person may believe today is the last day when the form says otherwise. Check the form, tell them the real date, and submit early when they ask.
+- Choice fields can reveal more questions. A category pick may unlock a second set of narrative fields that a first pass never showed. Map past the choices before drafting.
 
 ---
 
-## Step 2 — Draft every answer
+## Step 2 — Fill identity-only fields immediately
 
-Write each answer in the person's voice. Rules:
-
-- Match their natural tone — do not make it sound AI-written or corporate.
-- Keep bios and descriptions tight. Committees skim.
-- For "Why this event / why you": be specific to the event name, theme, or audience. Generic answers get passed over.
-- For talk descriptions: open with the problem, end with what attendees walk away with.
-- Never fabricate credentials, talk titles, or past events that aren't in their identity file.
-- If a field is optional and you have nothing strong to put there, say so and suggest skipping it.
-
-Present all answers together in a clean draft — field name, then answer, with a blank line between each.
+Enter standing facts from their identity file: name, email, location, LinkedIn, website, title. Nothing submits at this stage. The form sits filled, waiting on the narrative steps.
 
 ---
 
-## Step 3 — Get approval
+## Step 3 — Draft narratives from their identity file, never from scratch
 
-Say:
-
-> "Here's your full draft. Read it over — change anything that doesn't sound like you, and tell me which fields to fix. Once you say go, I'll [submit it / give you the final copy to paste]."
-
-Do not submit or finalize until they explicitly say yes.
-
----
-
-## Step 4 — Submit or hand off
-
-**If you can submit directly** (the form is in a browser you can reach):
-- Fill each field exactly as approved.
-- Screenshot or confirm the submission confirmation.
-- Note the submission date and any confirmation number.
-
-**If you cannot submit directly**:
-- Output a clean copy — one field per line, ready to paste.
-- Tell them exactly where to go and what to paste.
+- Pull talk shape, bio, and voice from their speaker sheet or identity doc.
+- Their signature session is the anchor — format, length, what attendees walk away with.
+- **Every claim comes from their record**: real events, real dates, real outcomes. State things exactly as far as they went ("selected to move forward" is not final approval; say so).
+- Never invent numbers, clients, results, or talk titles not in their materials.
+- Keep professional boundaries — don't promise access to employers, institutions, or clients the person hasn't authorized.
 
 ---
 
-## Step 5 — Record the outcome
+## Step 4 — Verify every field before submitting
 
-After submission, log it somewhere the person keeps track:
-- What you applied to (event name, program name)
-- Date submitted
-- Status: Submitted / Pending / Accepted / Declined
-- Any deadline or response date to watch
-
-If they have a tracking doc or spreadsheet, add it there. If not, suggest they start one.
+Read each application field against their identity doc:
+- Name, title, email, LinkedIn, location — exact match.
+- Bio facts — no inflation.
+- **Flag mismatches** instead of silently fixing them. If a form has no matching dropdown option, pick the closest fit and tell the person what you chose.
 
 ---
 
-## Tips for Muse and other agents
+## Step 5 — Show the full draft in chat, submit only on explicit approval
 
-If you are Muse (or any agent that cannot directly open URLs):
+- Present the complete draft — talk title, description, bio, all narrative answers — for their edits.
+- **Nothing submits without an explicit go-ahead.** Once they say move forward, submit without re-asking.
+- When they say "apply for me" and name a deadline, that is the go-ahead. Draft in their voice, submit, and report exactly what went in.
 
-1. Ask the person to **paste the form fields** into the chat — just the question text, not the whole page.
-2. Ask them to paste or share their identity doc / speaker sheet as text.
-3. Draft all answers in the chat.
-4. Tell them exactly which field gets which answer so they can paste it themselves.
-5. After they submit, ask for the confirmation and log it.
+---
+
+## Step 6 — Recheck the live form at submit time
+
+The live form is the truth, not the earlier map. Fields seen in a first pass may not exist on the final page, and dropdowns may lack expected options. If something changed, correct it openly before submitting.
+
+---
+
+## Step 7 — Verify submission and report exactly what went in
+
+- Confirm on the site's confirmation page and quote its exact wording.
+- Report every field as submitted, including substitutions the form forced (closest dropdown, full URL where a handle was expected).
+- **Verify staged work actually persisted.** A draft reported as staged is not staged until it is read back. If it is missing, recreate it, verify it, and say so plainly.
+
+---
+
+## Step 8 — Record the outcome
+
+- Save the submission facts, confirmation wording, and follow-up state the same day.
+- If the organization only reaches out on a yes, say so plainly — so silence is not misread as a no.
+
+---
+
+## Step 9 — Nominations: self-nomination plus a supporter kit
+
+- Pick one category and commit. The category should match the offering the person is building toward, not the longest list of everything they do. One nomination per person is common; duplicates do not help.
+- After their own submission, build a **supporter kit** they can forward:
+  - The form link and real deadline
+  - Exactly what to enter for their details
+  - Ready answers for every narrative question
+  - **Split the bio into angles** (educator, builder, community, etc.) so each supporter picks the side they actually know. Third person in the kit, first person in their own submission.
+- **Run the no-sauce check before anything is forwarded**: story and proof only, no systems, no prompts, no revenue numbers, no client names, no family details beyond what the person posts publicly. The how is what their offer sells.
+- File the kit somewhere they can resend it until the deadline.
+
+---
+
+## For Muse and agents that cannot open URLs directly
+
+1. Ask the person to **paste the form fields** into chat — just the question text.
+2. Ask them to paste their identity doc / speaker sheet as text.
+3. Draft all answers in chat, field by field.
+4. Tell them exactly which answer goes in which field so they can paste it themselves.
+5. After they submit, ask for the confirmation wording and log it.
 
 ---
 
 ## Identity file template
 
-If the person has no speaker sheet yet, ask them to fill this in once and save it:
+If the person has no speaker sheet yet, ask them to fill this in once and save it. Every future application takes under 10 minutes.
 
 ```
-FULL NAME:
+FULL NAME (public-facing):
 PREFERRED TITLE / ROLE:
-ORGANIZATION (if any):
+ORGANIZATION (if applicable):
 CITY, STATE/COUNTRY:
-EMAIL:
+PUBLIC EMAIL:
 WEBSITE:
-LINKEDIN:
-INSTAGRAM / TWITTER:
-HEADSHOT LINK (or "will upload"):
+LINKEDIN URL:
+INSTAGRAM / THREADS / X:
+HEADSHOT LINK:
 
 SHORT BIO (2–3 sentences):
 FULL BIO (1 paragraph):
 
 SIGNATURE TALK TITLE:
 SIGNATURE TALK DESCRIPTION (2–3 sentences):
-TALK FORMAT: (keynote / workshop / panel / fireside)
-IDEAL TALK LENGTH:
-AUDIENCE: (beginners / intermediate / mixed / professionals / students / general public)
+FORMAT: (keynote / workshop / panel / fireside)
+IDEAL LENGTH:
+AUDIENCE: (beginners / professionals / general / students / mixed)
 WHAT ATTENDEES WALK AWAY WITH:
 
-PAST SPEAKING (list events + years if known):
+PAST SPEAKING (events + years):
 VIDEO OR PROOF LINKS:
 TESTIMONIALS (optional):
 
 TOPICS I SPEAK ON:
-TOPICS I WILL NOT SPEAK ON:
+TOPICS I DO NOT SPEAK ON:
+PROFESSIONAL BOUNDARIES (anything agents should never promise or imply on your behalf):
 ```
-
-Once filled in, every future form takes under 10 minutes.
