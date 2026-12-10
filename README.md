@@ -1,16 +1,10 @@
 <div align="center">
 
-<br/>
+<img src="assets/apply-on-sight-cover.webp" alt="A smiling lavender application checklist in gold sneakers walks toward a microphone" width="720" />
 
-```
-╔══════════════════════════════════════════════╗
-║                                              ║
-║          A P P L Y  O N  S I G H T          ║
-║                                              ║
-║   You see the form. Your agent fills it.    ║
-║                                              ║
-╚══════════════════════════════════════════════╝
-```
+<h1>Apply on Sight</h1>
+
+<p><em>You see the form. Your agent fills it.</em></p>
 
 **An AI skill for speaker applications, nominations, fellowships, and awards.**
 Your agent maps the form, drafts every answer in your voice, gets your approval, and submits.
